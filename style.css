@@ -1,0 +1,24 @@
+/* Mesmas cores do app (src/renderer/src/styles.css). */
+:root { color-scheme: light dark; --bg: #fbfaf8; --line: #e9e7e2; --text: #2d2b35; --text-2: #55535e; --muted: #6f6d78; --accent: #6352d9; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161820; --line: #262a35; --text: #e8e8ee; --text-2: #b9bac6; --muted: #9496a3; --accent: #a99ef8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text-2); font: 16px/1.65 Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+.page { max-width: 660px; margin: 0 auto; padding: 32px 24px 64px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 72px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; text-decoration: none; }
+.brand img { width: 28px; height: 28px; border-radius: 7px; }
+h1, h2 { color: var(--text); letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 16px; }
+h2 { font-size: 19px; line-height: 1.35; margin: 44px 0 8px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+strong { color: var(--text); font-weight: 600; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+.lead { font-size: 18px; }
+.date { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+@media (max-width: 480px) { header { margin-bottom: 44px; } h1 { font-size: 28px; } }
