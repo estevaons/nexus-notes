@@ -3,37 +3,194 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nexus: suas conversas viram notas</title>
-  <meta name="description" content="O Nexus grava o que você fala e ouve, transcreve e guarda como notas na sua conta.">
+  <title>Nexus: você conversa, ele anota</title>
+  <meta name="description" content="O Nexus grava reuniões e ideias, transcreve e entrega resumo, decisões e tarefas em notas ligadas entre si. Para Linux e Android.">
+  <meta name="theme-color" content="#fbfaf8">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://estevaons.github.io/nexus-notes/">
+  <meta property="og:title" content="Você conversa. O Nexus anota.">
+  <meta property="og:description" content="Grava reuniões e ideias, transcreve e entrega resumo, decisões e tarefas. Para Linux e Android.">
+  <meta property="og:image" content="https://estevaons.github.io/nexus-notes/img/capa.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="fontes/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="inicio.css">
 </head>
 <body>
-<div class="page">
-  <header>
-    <a class="brand" href="./"><img src="icon.png" alt="">Nexus</a>
-    <a href="privacidade/">Privacidade</a>
-  </header>
-  <main>
-    <h1>Suas conversas viram notas</h1>
-    <p class="lead">O Nexus é um aplicativo para computadores Linux que grava reuniões e ideias, transcreve o áudio e guarda tudo como notas que você pode ler, editar e buscar.</p>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
 
-    <h2>Gravar e transcrever</h2>
-    <p>Você decide quando gravar, e a gravação inclui o microfone e o som do computador. A transcrição roda em um servidor, que apaga o áudio assim que o texto fica pronto.</p>
+<header class="top wrap">
+  <a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34">Nexus</a>
+  <nav aria-label="Seções">
+    <a href="#como">Como funciona</a>
+    <a href="#celular">No celular</a>
+    <a href="#privacidade">Privacidade</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn small" href="#baixar">Baixar</a>
+</header>
 
-    <h2>Organizar com a IA</h2>
-    <p>Com a sua própria conta do Claude ou do ChatGPT, o Nexus resume as gravações, separa tarefas e liga pessoas, projetos e assuntos. Você também pode fazer perguntas sobre as suas notas.</p>
+<main id="conteudo">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Você conversa.<br>O Nexus anota.</h1>
+      <div class="pitch">
+        <p>Grave a reunião ou a ideia que acabou de ter. O Nexus transcreve, resume, separa as tarefas e liga tudo às pessoas e aos projetos de que você falou.</p>
+        <div class="cta" id="cta">
+          <a class="btn" href="https://github.com/estevaons/nexus-notes/releases/latest/download/nexus.deb"><b>Baixar para Linux</b><span>Ubuntu, Debian e Mint</span></a>
+          <a class="btn alt" href="https://github.com/estevaons/nexus-notes/releases/latest/download/nexus.apk"><b>Baixar para Android</b><span>Android 10 ou mais novo</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="wrap">
+        <img class="window" src="img/app.webp" width="2640" height="1680" alt="O Nexus no computador, com a nota de uma reunião: resumo, decisões e tarefas, e ao lado as notas que apontam para ela." fetchpriority="high">
+        <div class="phone">
+          <picture>
+            <source media="(max-width: 600px)" srcset="img/celular-nota.webp">
+            <img src="img/celular-gravando.webp" width="780" height="1688" alt="O Nexus aberto no celular.">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <h2>Guardar na sua conta</h2>
-    <p>Notas, conversas e áudios ficam na sua conta, e não no disco do computador. O Nexus precisa de internet para abrir. Se ela cair depois, você continua e pode até fechá-lo: o que falta enviar fica guardado no aparelho, cifrado, e é apagado de lá assim que chega à sua conta.</p>
+  <section class="demo" id="como">
+    <div class="wrap">
+      <div class="head">
+        <h2>Da conversa solta à lista do que fazer</h2>
+        <p>Toque em um item da nota para ver de onde ele saiu.</p>
+      </div>
+      <div class="board">
+        <div class="said">
+          <h3>O que foi dito</h3>
+          <p><time>00:04</time><span>Bom, vamos lá. Marina, como é que tá a obra da loja da Vila?</span></p>
+          <p><time>00:11</time><span>Então, a elétrica terminou ontem. O que pega é o balcão, né, <mark data-k="data">o marceneiro só entrega dia 14 de janeiro. Não dá mais pra abrir no dia 9.</mark></span></p>
+          <p><time>00:29</time><span>Tá. <mark data-k="data">Então abre no outro sábado, dia 16.</mark> Fechado? Caio, e o café?</span></p>
+          <p><time>00:41</time><span>Eu consigo mandar os 40 quilos até o dia 13, mas aí <mark data-k="cafe">preciso do pedido confirmado nessa semana ainda.</mark></span></p>
+          <p><time>00:52</time><span><mark data-k="cafe">Confirmo amanhã, pode deixar.</mark> E as xícaras, a gente tinha falado em comprar, mas sei lá…</span></p>
+          <p><time>01:03</time><span><mark data-k="xicara">Aluga no começo, sai bem mais barato.</mark> <mark data-k="contato">Eu te mando o contato que a gente usou na outra loja.</mark></span></p>
+          <p><time>01:15</time><span>Boa. Ah, e o alvará, saiu?</span></p>
+          <p><time>01:18</time><span>Ainda não. <mark data-k="alvara">Deve sair até sexta, eu aviso.</mark></span></p>
+        </div>
+        <div class="note">
+          <h3>Abertura da loja da Vila</h3>
+          <h4>Decisões</h4>
+          <button type="button" data-k="data"><i class="dot"></i><span>Abrir no sábado, 16 de janeiro</span></button>
+          <button type="button" data-k="xicara"><i class="dot"></i><span>Alugar as xícaras no começo, em vez de comprar</span></button>
+          <h4>Tarefas</h4>
+          <button type="button" data-k="cafe"><i class="box"></i><span>Confirmar o pedido de 40 kg com o <em>Caio Nunes</em><small>Helena, 16/12</small></span></button>
+          <button type="button" data-k="contato"><i class="box"></i><span>Mandar o contato do aluguel de xícaras<small><em>Marina Prado</em></small></span></button>
+          <button type="button" data-k="alvara"><i class="box"></i><span>Avisar quando o alvará sair<small><em>Marina Prado</em>, sexta, 18/12</small></span></button>
+        </div>
+      </div>
+      <p class="fine">Exemplo com pessoas e loja fictícias, o mesmo das imagens desta página. A transcrição não marca quem falou: a IA deduz pela conversa.</p>
+    </div>
+  </section>
 
-    <h2>Entrar com o Google</h2>
-    <p>Você entra com e-mail e senha ou com a sua conta do Google. Na tela do Google, o aplicativo aparece com o nome <strong>nexus-notes</strong>. O Nexus recebe só o seu nome, e-mail e foto de perfil, e usa esses dados para identificar a sua conta. Ele não tem acesso ao Gmail, ao Drive, à agenda nem aos contatos.</p>
-  </main>
-  <footer>
-    <a href="privacidade/">Política de Privacidade</a>
-    <a href="mailto:estevaons.gt@gmail.com">Contato</a>
-  </footer>
-</div>
+  <section class="uses wrap">
+    <h2>Depois de gravar, é só perguntar</h2>
+    <article class="ask">
+      <div>
+        <h3>Ele responde com o que está nas suas notas</h3>
+        <p>“O que falta para abrir a loja?” O Nexus procura nas suas notas, junta o que encontrou e mostra de qual delas veio cada resposta. Se não estiver lá, ele diz.</p>
+      </div>
+      <picture>
+        <source media="(max-width: 600px)" srcset="img/perguntar-celular.webp" width="860" height="740">
+        <img src="img/perguntar.webp" width="1320" height="620" loading="lazy" alt="Pergunta: O que falta para abrir a loja da Vila? A resposta lista balcão, alvará e café, com links para as notas.">
+      </picture>
+    </article>
+    <div class="pair">
+      <article>
+        <picture>
+          <source media="(max-width: 600px)" srcset="img/escrever-celular.webp" width="860" height="1526">
+          <img src="img/escrever.webp" width="2008" height="1080" loading="lazy" alt="Conversa com a IA à esquerda e a nota Cartão de dez cafés, já organizada, à direita.">
+        </picture>
+        <h3>Escreva conversando</h3>
+        <p>Jogue a ideia do jeito que veio. A nota toma forma ao lado, e você ajusta pela conversa ou à mão.</p>
+      </article>
+      <article>
+        <img src="img/pessoa.webp" width="1432" height="770" loading="lazy" alt="Página de Marina Prado, com o histórico das conversas em que ela aparece.">
+        <h3>Cada pessoa e projeto tem a sua página</h3>
+        <p>Antes de falar com a Marina, abra a página dela: ali está o que vocês combinaram, com a data e a conversa de origem.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="mobile" id="celular">
+    <div class="wrap">
+      <div class="phone big"><img src="img/celular.webp" width="780" height="1688" loading="lazy" alt="Tela inicial do Nexus no celular, com o botão Gravar."></div>
+      <div class="text">
+        <h2>A ideia vem na rua. O botão também.</h2>
+        <p>O Nexus do Android grava com a tela apagada, transcreve e guarda na mesma conta do computador. Leia, busque e edite as suas notas de onde estiver.</p>
+        <dl>
+          <div><dt>No computador</dt><dd>Grava o microfone e o som do computador, então funciona em qualquer chamada: Meet, Zoom, Teams. É nele que a IA resume, responde e organiza.</dd></div>
+          <div><dt>No celular</dt><dd>Grava só o microfone, porque o Android não entrega o som das ligações. A gravação chega transcrita, e o computador a organiza depois.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="own wrap" id="privacidade">
+    <h2>O que você diz continua seu</h2>
+    <div class="facts">
+      <p><b>A transcrição não guarda o áudio.</b> O servidor que transcreve apaga a gravação assim que o texto fica pronto. Uma cópia compacta fica na sua conta, para você ouvir de novo.</p>
+      <p><b>Nada fica solto no aparelho.</b> As notas moram na sua conta e somem da memória quando você sai. Se faltar internet, o que não foi enviado fica guardado, cifrado, até chegar lá.</p>
+      <p><b>A IA é a sua.</b> Você conecta a sua conta do Claude ou do ChatGPT, e ela recebe só texto, nunca o áudio. Se preferir não conectar, nada vai para a IA, e a gravação e a transcrição continuam funcionando.</p>
+      <p><b>Sem anúncios e sem venda de dados.</b> O Nexus também não usa as suas notas para treinar modelos. E o que você apaga some de vez.</p>
+    </div>
+    <p class="honest">As notas não são cifradas de ponta a ponta: quem mantém o Nexus tem acesso técnico ao banco de dados. A <a href="privacidade/">Política de Privacidade</a> explica quando ele é usado e com quem os dados são compartilhados.</p>
+  </section>
+
+  <section class="get" id="baixar">
+    <div class="wrap">
+      <h2>Baixe e grave a primeira nota hoje</h2>
+      <div class="cards">
+        <article>
+          <h3>Linux</h3>
+          <p>Ubuntu 24.04, Debian 12, Mint 22 ou mais novos, em computadores Intel ou AMD de 64 bits.</p>
+          <a class="btn" href="https://github.com/estevaons/nexus-notes/releases/latest/download/nexus.deb"><b>Baixar o .deb</b><span>97 MB</span></a>
+          <ol>
+            <li>Baixe o arquivo. Ele vai para a pasta Downloads.</li>
+            <li>Abra o Terminal e cole este comando:
+              <div class="cmd"><code id="cmd">sudo apt install ~/Downloads/nexus.deb</code><button type="button" id="copy">Copiar</button></div></li>
+            <li>Abra o Nexus pelo menu de aplicativos e crie a sua conta. Ele ajuda a conectar a IA e a testar o som.</li>
+          </ol>
+        </article>
+        <article>
+          <h3>Android</h3>
+          <p>Android 10 ou mais novo. O Nexus não está na Play Store: você instala pelo arquivo.</p>
+          <a class="btn" href="https://github.com/estevaons/nexus-notes/releases/latest/download/nexus.apk"><b>Baixar o APK</b><span>2 MB</span></a>
+          <ol>
+            <li>Baixe o arquivo pelo navegador do celular e toque nele.</li>
+            <li>O Android avisa que o app vem de fora da loja. Toque em <b>Configurações</b> e permita a instalação por esse navegador.</li>
+            <li>Volte, toque em <b>Instalar</b> e entre com a mesma conta do computador.</li>
+          </ol>
+        </article>
+      </div>
+      <p class="fine">Ainda não há versão para Windows, Mac ou iPhone.</p>
+    </div>
+  </section>
+
+  <section class="faq wrap" id="duvidas">
+    <h2>Antes de baixar</h2>
+    <div>
+      <details open><summary>Preciso pagar uma assinatura de IA?</summary><p>Só para a parte da IA. Gravar, transcrever, escrever e buscar funcionam sem ela. Para resumir, organizar e responder perguntas, o Nexus usa a sua assinatura do Claude, pelo Claude Code, ou do ChatGPT, pelo Codex. São os programas oficiais, e o Nexus os instala se você não os tiver.</p></details>
+      <details><summary>Quanto tempo leva para transcrever?</summary><p>Uma hora de áudio fica pronta em cerca de dois minutos, mais o tempo de envio pela sua internet.</p></details>
+      <details><summary>Funciona sem internet?</summary><p>O Nexus precisa de internet para abrir. Se ela cair depois, você continua gravando e escrevendo, e pode até fechar o app: o que falta enviar fica guardado, cifrado, e segue para a sua conta quando ele abrir de novo com internet.</p></details>
+      <details><summary>Preciso avisar que estou gravando?</summary><p>Sim. Avise quem está na conversa e peça o consentimento quando for necessário. O Nexus só grava quando você manda e não avisa os outros participantes por você.</p></details>
+      <details><summary>Por que o Google mostra o nome “nexus-notes”?</summary><p>É o nome do Nexus na tela de login do Google. Ele recebe só o seu nome, e-mail e foto de perfil, para identificar a sua conta. Não tem acesso ao Gmail, ao Drive, à agenda nem aos contatos. Você também pode entrar com e-mail e senha.</p></details>
+      <details><summary>Como atualizo?</summary><p>Baixe a versão nova nesta página e instale por cima. As suas notas ficam na conta, então nada se perde.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <a class="brand" href="./"><img src="icon.png" alt="" width="28" height="28">Nexus</a>
+  <a href="privacidade/">Privacidade e contato</a>
+  <small>O Nexus é independente. Claude é uma marca da Anthropic, e ChatGPT, da OpenAI.</small>
+</footer>
+<script src="inicio.js"></script>
 </body>
 </html>
