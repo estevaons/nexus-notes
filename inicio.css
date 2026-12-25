@@ -108,7 +108,8 @@ dd { margin: 0; font-size: 16px; }
 .agents dd, .agents .fine { color: #46425c; }
 .agents .fine { grid-column: 1 / -1; max-width: 76ch; }
 .term { background: var(--night); color: #f3f1ea; border-radius: 22px; padding: clamp(22px, 2.8vw, 38px); }
-.term h3 { font-size: 19px; color: #aaa6bb; margin-bottom: 20px; }
+.term h3 { display: flex; align-items: center; gap: 16px; font: 14px/1.5 ui-monospace, 'SF Mono', Menlo, monospace; letter-spacing: 0; color: #aaa6bb; margin-bottom: 26px; }
+.term h3 b { display: block; font-size: 16px; color: #f3f1ea; }
 .term p { font-size: 17px; line-height: 1.5; }
 .term .you { position: relative; margin: 26px 0 12px; padding-left: 22px; font-weight: 600; }
 .term h3 + .you { margin-top: 0; }
