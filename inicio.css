@@ -101,6 +101,21 @@ dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 
 dt { font: 650 21px/1.2 Funnel, sans-serif; margin-bottom: 8px; }
 dd { margin: 0; font-size: 16px; }
 
+/* agentes */
+.agents { background: #eae7fb; padding-block: clamp(64px, 8vw, 120px); }
+.agents .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(32px, 6vw, 96px); align-items: center; }
+.agents .text > p { font-size: clamp(18px, 1.6vw, 20px); margin-top: 20px; max-width: 34em; color: #46425c; }
+.agents dd, .agents .fine { color: #46425c; }
+.agents .fine { grid-column: 1 / -1; max-width: 76ch; }
+.term { background: var(--night); color: #f3f1ea; border-radius: 22px; padding: clamp(22px, 2.8vw, 38px); }
+.term h3 { font-size: 19px; color: #aaa6bb; margin-bottom: 20px; }
+.term p { font-size: 17px; line-height: 1.5; }
+.term .you { position: relative; margin: 26px 0 12px; padding-left: 22px; font-weight: 600; }
+.term h3 + .you { margin-top: 0; }
+.term .you::before { content: '›'; position: absolute; left: 0; color: var(--marker); }
+.term .did { margin-bottom: 6px; padding-left: 22px; font: 14px/1.5 ui-monospace, 'SF Mono', Menlo, monospace; color: #aaa6bb; }
+.term .did + p:not(.did) { margin-top: 14px; }
+
 /* privacidade */
 .own { padding-block: clamp(72px, 9vw, 136px); }
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 52px) clamp(32px, 7vw, 104px); margin-top: clamp(32px, 4.5vw, 64px); color: var(--soft); }
@@ -138,10 +153,12 @@ footer small { font-size: 14px; color: var(--soft); margin-left: auto; }
 @media (max-width: 1080px) {
   .pitch, .ask { grid-template-columns: minmax(0, 1fr); }
 }
-@media (max-width: 860px) {
+@media (max-width: 960px) {
   .top nav { display: none; }
   .top .btn { margin-left: auto; }
-  .board, .pair, .cards, .faq, .facts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 860px) {
+  .board, .pair, .cards, .faq, .facts, .agents .wrap { grid-template-columns: minmax(0, 1fr); }
   .note q { margin-top: 8px; font-size: 15px; font-style: italic; quotes: '“' '”'; }
   .note button.on q { display: block; }
   .mobile .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
